@@ -1,0 +1,12 @@
+/* Point (b): Coding Guidelines CSS */
+body {
+    font-family: 'Arial', sans-serif; /* Standar font */
+    background-color: #f4f4f4;
+}
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: none;
+}
+.navbar-brand {
+    font-weight: bold;
+}
